@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+
+  /* ==========================================================
+     BACKGROUND
+  ========================================================== */
+
+  --color-bg: #050505;
+  --color-bg-secondary: #0B0B0B;
+  --color-surface: #111111;
+  --color-card: #171717;
+  --color-card-hover: #1E1E1E;
+
+  /* ==========================================================
+     DEVCLUB GREEN
+  ========================================================== */
+
+  --color-primary: #39D353;
+  --color-primary-hover: #2BC646;
+  --color-primary-light: #6FFF87;
+  --color-primary-dark: #208C39;
+
+  --color-primary-glow: rgba(57, 211, 83, .45);
+
+  /* ==========================================================
+     DEVCLUB PURPLE
+  ========================================================== */
+
+  --color-purple: #5A0EA8;
+  --color-purple-hover: #6A15C2;
+  --color-purple-light: #8A43E8;
+  --color-purple-dark: #430A7D;
+
+  --color-purple-glow: rgba(90, 14, 168, .45);
+
+  /* ==========================================================
+     ACCENTS
+  ========================================================== */
+
+  --color-cyan: #00D4FF;
+  --color-success: #22C55E;
+  --color-warning: #FACC15;
+  --color-danger: #EF4444;
+
+  /* ==========================================================
+     TEXT
+  ========================================================== */
+
+  --color-text: #F8FAFC;
+  --color-text-secondary: #CBD5E1;
+  --color-muted: #94A3B8;
+
+  /* ==========================================================
+     BORDER
+  ========================================================== */
+
+  --color-border: #262626;
+  --color-border-light: #3A3A3A;
+
+  /* ==========================================================
+     GRADIENTS
+  ========================================================== */
+
+  --gradient-primary:
+    linear-gradient(
+      180deg,
+      #39D353 0%,
+      #2BC646 100%
+    );
+
+  --gradient-purple:
+    linear-gradient(
+      180deg,
+      #8A43E8 0%,
+      #5A0EA8 100%
+    );
+
+  --gradient-dark:
+    linear-gradient(
+      180deg,
+      #121212 0%,
+      #050505 100%
+    );
+
+  --gradient-card:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,.03),
+      rgba(255,255,255,.01)
+    );
+
+  /* ==========================================================
+     SHADOWS
+  ========================================================== */
+
+  --shadow-primary:
+    0 0 20px rgba(57,211,83,.25);
+
+  --shadow-primary-lg:
+    0 0 50px rgba(57,211,83,.40);
+
+  --shadow-purple:
+    0 0 20px rgba(90,14,168,.30);
+
+  --shadow-purple-lg:
+    0 0 50px rgba(90,14,168,.45);
+
+  /* ==========================================================
+     RADIUS
+  ========================================================== */
+
+  --radius-xs: .375rem;
+  --radius-sm: .5rem;
+  --radius-md: .75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 999px;
+
+  /* ==========================================================
+     CONTAINER
+  ========================================================== */
+
+  --container: 1400px;
+
+  /* ==========================================================
+     SPACING
+  ========================================================== */
+
+  --section-spacing: 8rem;
+  --section-spacing-mobile: 5rem;
+
+  /* ==========================================================
+     BLUR
+  ========================================================== */
+
+  --blur-sm: 8px;
+  --blur-md: 16px;
+  --blur-lg: 32px;
+
+  /* ==========================================================
+     TRANSITIONS
+  ========================================================== */
+
+  --transition-fast: .2s;
+  --transition-normal: .35s;
+  --transition-slow: .6s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-40px) rotate(8deg);
+  }
+}
+
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes tech-rain {
+
+  0% {
+
+    transform:
+      translateY(-100px)
+      rotate(0deg);
+
+  }
+
+
+  70% {
+
+    transform:
+      translateY(80vh)
+      rotate(180deg);
+
+  }
+
+
+  100% {
+
+    transform:
+      translateY(90vh)
+      rotate(360deg);
+
+  }
+
+}
+
+
+
+.animate-tech-rain {
+
+  animation:
+    tech-rain 3s
+    cubic-bezier(.2,.8,.3,1)
+    forwards;
+
+}
